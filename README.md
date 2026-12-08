@@ -66,30 +66,60 @@
 
 Covalent provides multi-chain blockchain data infrastructure, published as the GoldRush APIs. Its API covers token balances, transactions, transfers, ABIs, NFTs, DeFi positions and cross-chain queries across supported networks, including Bitcoin and Hyperliquid.
 
-**Areas:** Blockchain · Web3 · Multi-Chain · Data Infrastructure · Cryptocurrency · DeFi · NFT · Hyperliquid · GoldRush · AI Agents · Real-Time · Ethereum
+**Areas:** Blockchain · Web3 · Multi-Chain · Data Infrastructure · Cryptocurrency · DeFi · NFT · Hyperliquid · Gold Rush · AI Agents · Real-Time · Ethereum
 
 ## Covalent on APIs.io
 
 Everything profiled for Covalent is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/covalent/](https://apis.io/providers/covalent/)** — or go straight to one of the APIs or properties below.
 
-### APIs (17)
+### APIs (47)
 
 - [GoldRush Hyperliquid WebSocket API](https://apis.io/apis/covalent/goldrush-hyperliquid-websocket-api/) — WebSocket channels for Hyperliquid markets including l2Book (wire-equal to the public feed), l2BookDiff (GoldRush-exclusive differential updates), and…
 - [Covalent ABI API](https://apis.io/apis/covalent/covalent-abi-api/) — Manage ABI definitions used for log and function decoding.
-- [Covalent Balances API](https://apis.io/apis/covalent/covalent-balances-api/) — Native, ERC20, ERC721, ERC1155, and historical token balances.
-- [Covalent Base API](https://apis.io/apis/covalent/covalent-base-api/) — Blocks, gas prices, log events, address resolution, chain status.
-- [Covalent Bitcoin API](https://apis.io/apis/covalent/covalent-bitcoin-api/) — Bitcoin balance and transaction lookups (HD and non-HD).
-- [Covalent Cross-Chain API](https://apis.io/apis/covalent/covalent-cross-chain-api/) — Discover an address's activity across all supported chains.
 - [Covalent Data API](https://apis.io/apis/covalent/covalent-data-api/) — x402-priced data endpoints.
 - [Covalent Destinations API](https://apis.io/apis/covalent/covalent-destinations-api/) — Manage destination connections (ClickHouse, Kafka, S3/GCS/R2, Postgres, SQS, Webhook).
 - [Covalent Discovery API](https://apis.io/apis/covalent/covalent-discovery-api/) — List and search x402 endpoints exposed by GoldRush.
 - [Covalent Info API](https://apis.io/apis/covalent/covalent-info-api/) — Dispatching POST endpoint for Hyperliquid info types.
 - [Covalent NFT API](https://apis.io/apis/covalent/covalent-nft-api/) — NFTs held by an address and collection ownership checks.
 - [Covalent Pipelines API](https://apis.io/apis/covalent/covalent-pipelines-api/) — Create, list, update, and delete data pipelines.
-- [Covalent Pricing API](https://apis.io/apis/covalent/covalent-pricing-api/) — Historical token prices and pool spot prices.
-- [Covalent Security API](https://apis.io/apis/covalent/covalent-security-api/) — Token approvals across ERC20 and NFT contracts.
 - [Covalent Transactions API](https://apis.io/apis/covalent/covalent-transactions-api/) — Transaction lookups by address, block, and time bucket.
 - [Covalent Transforms API](https://apis.io/apis/covalent/covalent-transforms-api/) — Manage SQL transforms applied to decoded events before delivery.
+- [Covalent Check Ownership In Nft Collection API](https://apis.io/apis/covalent/covalent-check-ownership-in-nft-collection-api/) — The check-ownership-in-nft-collection API from Covalent — 1 operation(s) for check-ownership-in-nft-collection.
+- [Covalent Check Ownership In Nft Collection Token API](https://apis.io/apis/covalent/covalent-check-ownership-in-nft-collection-token-api/) — The check-ownership-in-nft-collection-token API from Covalent — 1 operation(s) for check-ownership-in-nft-collection-token.
+- [Covalent Get A Block API](https://apis.io/apis/covalent/covalent-get-a-block-api/) — The get-a-block API from Covalent — 1 operation(s) for get-a-block.
+- [Covalent Get A Transaction API](https://apis.io/apis/covalent/covalent-get-a-transaction-api/) — The get-a-transaction API from Covalent — 1 operation(s) for get-a-transaction.
+- [Covalent Get Address Activity API](https://apis.io/apis/covalent/covalent-get-address-activity-api/) — The get-address-activity API from Covalent — 1 operation(s) for get-address-activity.
+- [Covalent Get All Chain Statuses API](https://apis.io/apis/covalent/covalent-get-all-chain-statuses-api/) — The get-all-chain-statuses API from Covalent — 1 operation(s) for get-all-chain-statuses.
+- [Covalent Get All Chains API](https://apis.io/apis/covalent/covalent-get-all-chains-api/) — The get-all-chains API from Covalent — 1 operation(s) for get-all-chains.
+- [Covalent Get All Transactions In A Block API](https://apis.io/apis/covalent/covalent-get-all-transactions-in-a-block-api/) — The get-all-transactions-in-a-block API from Covalent — 2 operation(s) for get-all-transactions-in-a-block.
+- [Covalent Get All Transactions In A Block By Page API](https://apis.io/apis/covalent/covalent-get-all-transactions-in-a-block-by-page-api/) — The get-all-transactions-in-a-block-by-page API from Covalent — 1 operation(s) for get-all-transactions-in-a-block-by-page.
+- [Covalent Get Allchains Balances API](https://apis.io/apis/covalent/covalent-get-allchains-balances-api/) — The get-allchains-balances API from Covalent — 1 operation(s) for get-allchains-balances.
+- [Covalent Get Allchains Transactions API](https://apis.io/apis/covalent/covalent-get-allchains-transactions-api/) — The get-allchains-transactions API from Covalent — 1 operation(s) for get-allchains-transactions.
+- [Covalent Get Bitcoin Balance For Address API](https://apis.io/apis/covalent/covalent-get-bitcoin-balance-for-address-api/) — The get-bitcoin-balance-for-address API from Covalent — 1 operation(s) for get-bitcoin-balance-for-address.
+- [Covalent Get Bitcoin Balances For Hd Address API](https://apis.io/apis/covalent/covalent-get-bitcoin-balances-for-hd-address-api/) — The get-bitcoin-balances-for-hd-address API from Covalent — 1 operation(s) for get-bitcoin-balances-for-hd-address.
+- [Covalent Get Block Heights API](https://apis.io/apis/covalent/covalent-get-block-heights-api/) — The get-block-heights API from Covalent — 1 operation(s) for get-block-heights.
+- [Covalent Get Earliest Transactions For Address V3 API](https://apis.io/apis/covalent/covalent-get-earliest-transactions-for-address-v3-api/) — The get-earliest-transactions-for-address-v3 API from Covalent — 1 operation(s) for get-earliest-transactions-for-address-v3.
+- [Covalent Get Erc20 Token Transfers For Address API](https://apis.io/apis/covalent/covalent-get-erc20-token-transfers-for-address-api/) — The get-erc20-token-transfers-for-address API from Covalent — 1 operation(s) for get-erc20-token-transfers-for-address.
+- [Covalent Get Gas Prices API](https://apis.io/apis/covalent/covalent-get-gas-prices-api/) — The get-gas-prices API from Covalent — 1 operation(s) for get-gas-prices.
+- [Covalent Get Historical Bitcoin Balance For Address API](https://apis.io/apis/covalent/covalent-get-historical-bitcoin-balance-for-address-api/) — The get-historical-bitcoin-balance-for-address API from Covalent — 1 operation(s) for get-historical-bitcoin-balance-for-address.
+- [Covalent Get Historical Portfolio Value Over Time API](https://apis.io/apis/covalent/covalent-get-historical-portfolio-value-over-time-api/) — The get-historical-portfolio-value-over-time API from Covalent — 1 operation(s) for get-historical-portfolio-value-over-time.
+- [Covalent Get Historical Token Balances For Address API](https://apis.io/apis/covalent/covalent-get-historical-token-balances-for-address-api/) — The get-historical-token-balances-for-address API from Covalent — 1 operation(s) for get-historical-token-balances-for-address.
+- [Covalent Get Historical Token Prices API](https://apis.io/apis/covalent/covalent-get-historical-token-prices-api/) — The get-historical-token-prices API from Covalent — 1 operation(s) for get-historical-token-prices.
+- [Covalent Get Log Events By Contract Address API](https://apis.io/apis/covalent/covalent-get-log-events-by-contract-address-api/) — The get-log-events-by-contract-address API from Covalent — 1 operation(s) for get-log-events-by-contract-address.
+- [Covalent Get Log Events By Topic Hash API](https://apis.io/apis/covalent/covalent-get-log-events-by-topic-hash-api/) — The get-log-events-by-topic-hash API from Covalent — 1 operation(s) for get-log-events-by-topic-hash.
+- [Covalent Get Logs API](https://apis.io/apis/covalent/covalent-get-logs-api/) — The get-logs API from Covalent — 1 operation(s) for get-logs.
+- [Covalent Get Native Token Balance API](https://apis.io/apis/covalent/covalent-get-native-token-balance-api/) — The get-native-token-balance API from Covalent — 1 operation(s) for get-native-token-balance.
+- [Covalent Get Nfts For Address API](https://apis.io/apis/covalent/covalent-get-nfts-for-address-api/) — The get-nfts-for-address API from Covalent — 1 operation(s) for get-nfts-for-address.
+- [Covalent Get Paginated Transactions For Address V3 API](https://apis.io/apis/covalent/covalent-get-paginated-transactions-for-address-v3-api/) — The get-paginated-transactions-for-address-v3 API from Covalent — 1 operation(s) for get-paginated-transactions-for-address-v3.
+- [Covalent Get Pool Spot Prices API](https://apis.io/apis/covalent/covalent-get-pool-spot-prices-api/) — The get-pool-spot-prices API from Covalent — 1 operation(s) for get-pool-spot-prices.
+- [Covalent Get Recent Transactions For Address V3 API](https://apis.io/apis/covalent/covalent-get-recent-transactions-for-address-v3-api/) — The get-recent-transactions-for-address-v3 API from Covalent — 1 operation(s) for get-recent-transactions-for-address-v3.
+- [Covalent Get Resolved Address For Registered Address API](https://apis.io/apis/covalent/covalent-get-resolved-address-for-registered-address-api/) — The get-resolved-address-for-registered-address API from Covalent — 1 operation(s) for get-resolved-address-for-registered-address.
+- [Covalent Get Time Bucket Transactions For Address V3 API](https://apis.io/apis/covalent/covalent-get-time-bucket-transactions-for-address-v3-api/) — The get-time-bucket-transactions-for-address-v3 API from Covalent — 1 operation(s) for get-time-bucket-transactions-for-address-v3.
+- [Covalent Get Token Approvals For Address API](https://apis.io/apis/covalent/covalent-get-token-approvals-for-address-api/) — The get-token-approvals-for-address API from Covalent — 1 operation(s) for get-token-approvals-for-address.
+- [Covalent Get Token Balances For Address API](https://apis.io/apis/covalent/covalent-get-token-balances-for-address-api/) — The get-token-balances-for-address API from Covalent — 1 operation(s) for get-token-balances-for-address.
+- [Covalent Get Token Holders As Of Any Block Height V2 API](https://apis.io/apis/covalent/covalent-get-token-holders-as-of-any-block-height-v2-api/) — The get-token-holders-as-of-any-block-height-v2 API from Covalent — 1 operation(s) for get-token-holders-as-of-any-block-height-v2.
+- [Covalent Get Transaction Summary For Address API](https://apis.io/apis/covalent/covalent-get-transaction-summary-for-address-api/) — The get-transaction-summary-for-address API from Covalent — 1 operation(s) for get-transaction-summary-for-address.
+- [Covalent Get Transactions For Bitcoin Address API](https://apis.io/apis/covalent/covalent-get-transactions-for-bitcoin-address-api/) — The get-transactions-for-bitcoin-address API from Covalent — 1 operation(s) for get-transactions-for-bitcoin-address.
 - [Covalent Graph QL API](https://apis.io/apis/covalent/covalent-graph-ql-api/) — Single GraphQL endpoint serving queries and subscriptions.
 
 ### Published properties
@@ -120,11 +150,13 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Covalent Agentic Access](https://apis.io/agentic-access/covalent/covalent-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (4)
 
 The data models the API reads and writes.
 
 - [GoldRush Balance](https://apis.io/schemas/covalent/covalent-balance/)
+- [GraphQLRequest](https://apis.io/schemas/covalent/covalent-graph-qlrequest/)
+- [GraphQLResponse](https://apis.io/schemas/covalent/covalent-graph-qlresponse/)
 - [GoldRush Transaction](https://apis.io/schemas/covalent/covalent-transaction/)
 
 #### JSON-LD (1)
@@ -172,12 +204,44 @@ Postman and Open Collection request collections.
 - [GoldRush Foundational ABI Base API](https://apis.io/collections/covalent/postman-covalent-base-api/)
 - …and 14 more published on APIs.io
 
-#### Governance rules (2)
+#### Overlays (48)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Covalent Abi Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-abi-api-phrasing-overlay/)
+- [Covalent Balances Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-balances-api-phrasing-overlay/)
+- [Covalent Check Ownership In Nft Collection Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-check-ownership-in-nft-collection-api-phrasing-overlay/)
+- [Covalent Check Ownership In Nft Collection Token Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-check-ownership-in-nft-collection-token-api-phrasing-overlay/)
+- [Covalent Data Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-data-api-phrasing-overlay/)
+- [Covalent Destinations Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-destinations-api-phrasing-overlay/)
+- [Covalent Discovery Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-discovery-api-phrasing-overlay/)
+- [Covalent Get A Block Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-a-block-api-phrasing-overlay/)
+- [Covalent Get A Transaction Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-a-transaction-api-phrasing-overlay/)
+- [Covalent Get Address Activity Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-address-activity-api-phrasing-overlay/)
+- [Covalent Get All Chain Statuses Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-all-chain-statuses-api-phrasing-overlay/)
+- [Covalent Get All Chains Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-all-chains-api-phrasing-overlay/)
+- [Covalent Get All Transactions In A Block Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-all-transactions-in-a-block-api-phrasing-overlay/)
+- [Covalent Get All Transactions In A Block By Page Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-all-transactions-in-a-block-by-page-api-phrasing-overlay/)
+- [Covalent Get Allchains Balances Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-allchains-balances-api-phrasing-overlay/)
+- [Covalent Get Allchains Transactions Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-allchains-transactions-api-phrasing-overlay/)
+- [Covalent Get Bitcoin Balance For Address Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-bitcoin-balance-for-address-api-phrasing-overlay/)
+- [Covalent Get Bitcoin Balances For Hd Address Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-bitcoin-balances-for-hd-address-api-phrasing-overlay/)
+- [Covalent Get Block Heights Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-block-heights-api-phrasing-overlay/)
+- [Covalent Get Earliest Transactions For Address V3 Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-earliest-transactions-for-address-v3-api-phrasing-overlay/)
+- [Covalent Get Erc20 Token Transfers For Address Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-erc20-token-transfers-for-address-api-phrasing-overlay/)
+- [Covalent Get Gas Prices Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-gas-prices-api-phrasing-overlay/)
+- [Covalent Get Historical Bitcoin Balance For Address Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-historical-bitcoin-balance-for-address-api-phrasing-overlay/)
+- [Covalent Get Historical Portfolio Value Over Time Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-historical-portfolio-value-over-time-api-phrasing-overlay/)
+- [Covalent Get Historical Token Balances For Address Api Phrasing Overlay](https://apis.io/overlays/covalent/covalent-get-historical-token-balances-for-address-api-phrasing-overlay/)
+- …and 23 more published on APIs.io
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Covalent — asyncapi rules](https://apis.io/rules/covalent/covalent-asyncapi-spectral-rules/)
 - [Covalent — jsonschema rules](https://apis.io/rules/covalent/covalent-jsonschema-spectral-rules/)
+- [Covalent API Rules](https://apis.io/rules/covalent/covalent-rules/)
 
 #### Security (2)
 
@@ -186,11 +250,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Covalent Authentication](https://apis.io/security/covalent/covalent-authentication/)
 - [Covalent Domain Security](https://apis.io/security/covalent/covalent-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Covalent Plans Pricing](https://apis.io/plans/covalent/covalent-plans-pricing/)
+- [Covalent Price Estimates](https://apis.io/plans/covalent/covalent-price-estimates/)
 
 #### Rate limits (1)
 
@@ -210,6 +275,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.covalenthq.com)
 - [Documentation](https://goldrush.dev/docs/api-reference/foundational-api/)
+- [Getting started](https://goldrush.dev/docs/goldrush-foundational-api/quickstart)
+- [API reference](https://goldrush.dev/chains/)
 - [Pricing](https://goldrush.dev/pricing/)
 - [Support](https://goldrush.dev/support/)
 - [Changelog](https://goldrush.dev/docs/changelog)
@@ -218,18 +285,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.9** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.5** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 65.4 |
+| Discoverability | 78.6 |
+| Contract quality | 70.4 |
 | Contract governance | 27.3 |
-| Operational transparency | 44.7 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 63.1 |
-| Access clarity | 47.4 |
+| Access clarity | 57.4 |
 
-**Agent readiness 29.6** — agent-ready
+**Agent readiness 29.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -242,7 +309,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -254,8 +321,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/covalent/](https://apis.io/providers/covalent/).
 
