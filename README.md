@@ -281,6 +281,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://goldrush.dev/support/)
 - [Changelog](https://goldrush.dev/docs/changelog)
 - [Blog](https://goldrush.dev/blog/)
+- [Terms of service](https://www.covalenthq.com/terms-of-use)
+- [Privacy policy](https://www.covalenthq.com/privacy-policy)
 - [Status](https://status.goldrush.dev)
 
 ## API Evangelist rating
